@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title> Sayı Tabanı Dönüştürücü </title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+
+<body>
+
+    <br>
+    <table> 
+      
+        <tr>
+            <td colspan="3" class="yazilar"> Dönüştürülen sayı tabanı: </td>
+            <td colspan="3" class="yazilar"> Dönüştürüleceği sayı tabanı: </td>
+        </tr>
+        <tr>
+            <td> <input type="text" id="sayi"> </td>
+
+            <td> 
+            <select id="sayi_input">
+                <option>SEÇİM YAPINIZ</option>
+                <option>Decimal</option>
+                <option>Binary</option>
+                <option>Hexadecimal</option>
+                <option>Octal</option>
+            </select>
+            </td>
+
+            <td width="300"></td>
+            
+      
+            <td> 
+            <select id="sayi_output">
+                <option>SEÇİM YAPINIZ</option>
+                <option>Decimal</option>
+                <option>Binary</option>
+                <option>Hexadecimal</option>
+                <option>Octal</option>
+            </select>
+            </td>
+
+            <td> <span id="sayi_result" class="metin-kutusu"> </span> </td>
+        </tr>
+       
+    </table>
+    <br>
+
+    <button onclick="NumberConvert('sayi','sayi_input','sayi_output','sayi_result')" class="yazilar"> Dönüştür </button>
+    <a href="index.html"> <button> Geri Dön </button></a>
+    
+
+    <script src="script.js"> </script>
+
+</body>
+</html>

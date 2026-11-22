@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title> Giriş Yap </title>
+    <link rel="stylesheet" href="stil.css">
+    
+</head>
+
+<body>
+    <h1> Giriş Yapın</h1>
+
+    <form>
+        <table>
+
+            <tr>
+                <td class="yazilar"> Kullanıcı Adınız:</td>
+                <td> <input type="text" id="username"> </td>
+            </tr>
+            <tr>
+                <td class="yazilar"> Şifreniz:</td>
+                <td> <input type="password" id="password"> </td>
+            </tr>
+
+        </table>
+    </form> <br>
+
+    <button type="button" onclick="GirisIslemi()"> Giriş Yap </button> 
+    <a href="index.html" target="_self"> <button> Geri Dön  </button> </a> <br>
+
+    <span class="yazilar">Üye Değil misiniz? </span>
+    <a href="http://127.0.0.1:3000/sign_up.html" class="yazilar"> Kaydolun </a> <br> <br>
+
+    <span id="message" class="yazilar"> </span>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

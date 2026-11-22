@@ -1,0 +1,155 @@
+const http = require("http");
+const fs = require("fs");
+const path = require("path");
+const { DatabaseSync } = require("node:sqlite");
+
+const klasorYolu = __dirname;
+const dbYolu = path.join(klasorYolu, "database.db");
+
+// Mevcut database.db dosyasını açar ve tablo yoksa oluşturur
+const db = new DatabaseSync(dbYolu);
+db.exec(`
+  CREATE TABLE IF NOT EXISTS Users (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    Name TEXT,
+    Surname TEXT,
+    Email TEXT,
+    Username TEXT UNIQUE,
+    Password TEXT
+  )
+`);
+
+const insertStmt = db.prepare(`
+  INSERT INTO Users (Name, Surname, Email, Username, Password)
+  VALUES (?, ?, ?, ?, ?)
+`);
+
+const selectLoginStmt = db.prepare(`
+  SELECT ID FROM Users WHERE Username = ? AND Password = ?
+`);
+
+
+
+
+const mimeTipleri = {
+  ".html": "text/html; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".js": "application/javascript; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".svg": "image/svg+xml",
+};
+
+const server = http.createServer((req, res) => {
+  const urlYolu = req.url.split("?")[0];
+
+  // Kayıt endpoint'i
+  if (req.method === "POST" && urlYolu === "/api/kayit") {
+    let body = "";
+    req.on("data", (chunk) => {
+      body += chunk.toString();
+    });
+
+    req.on("end", () => {
+      try {
+        const { Name, Surname, Email, Username, Password } = JSON.parse(body || "{}");
+
+        const nameTemiz = (Name || "").trim();
+        const surnameTemiz = (Surname || "").trim();
+        const emailTemiz = (Email || "").trim();
+        const usernameTemiz = (Username || "").trim();
+        const passwordTemiz = Password || "";
+
+        if (!nameTemiz || !surnameTemiz || !emailTemiz || !usernameTemiz || !passwordTemiz) {
+          res.writeHead(400, { "Content-Type": "application/json; charset=utf-8" });
+          return res.end(JSON.stringify({ mesaj: "Tüm alanlar zorunludur." }));
+        }
+
+        insertStmt.run(nameTemiz, surnameTemiz, emailTemiz, usernameTemiz, passwordTemiz);
+
+        res.writeHead(201, { "Content-Type": "application/json; charset=utf-8" });
+        res.end(JSON.stringify({ mesaj: "Kullanıcı başarıyla kaydedildi." }));
+      } catch (err) {
+        // Username UNIQUE çakışması kontrolü
+        if (err && (err.code === "SQLITE_CONSTRAINT_UNIQUE" || String(err.message).includes("UNIQUE"))) {
+          res.writeHead(409, { "Content-Type": "application/json; charset=utf-8" });
+          return res.end(JSON.stringify({ mesaj: "Bu kullanıcı adı zaten alınmış." }));
+        }
+
+        console.error("Veritabanı hatası:", err);
+        res.writeHead(500, { "Content-Type": "application/json; charset=utf-8" });
+        res.end(JSON.stringify({ mesaj: "Veritabanına kaydedilirken hata oluştu." }));
+      }
+    });
+    return;
+  }
+
+
+
+
+// Giriş endpoint'i (düz şifre kontrolü)
+  if (req.method === "POST" && urlYolu === "/api/giris") {
+    let body = "";
+    req.on("data", (chunk) => {
+      body += chunk.toString();
+    });
+
+    req.on("end", () => {
+      try {
+        const { Username, Password } = JSON.parse(body || "{}");
+        const usernameTemiz = (Username || "").trim();
+        const passwordTemiz = Password || "";
+
+        if (!usernameTemiz || !passwordTemiz) {
+          res.writeHead(400, { "Content-Type": "application/json; charset=utf-8" });
+          return res.end(JSON.stringify({ mesaj: "hata" }));
+        }
+
+        const kayit = selectLoginStmt.get(usernameTemiz, passwordTemiz);
+
+        if (!kayit) {
+          res.writeHead(401, { "Content-Type": "application/json; charset=utf-8" });
+          return res.end(JSON.stringify({ mesaj: "hata" }));
+        }
+
+        res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+        res.end(JSON.stringify({ mesaj: "başarılı" }));
+      } catch (err) {
+        console.error("Giriş hatası:", err);
+        res.writeHead(500, { "Content-Type": "application/json; charset=utf-8" });
+        res.end(JSON.stringify({ mesaj: "hata" }));
+      }
+    });
+    return;
+  }
+  
+
+  // Statik dosyaları sunma (varsayılan: sign_up.html)
+  const hedefDosya = urlYolu === "/" ? "sign_up.html" : urlYolu.replace(/^\/+/, "");
+  const tamYol = path.resolve(klasorYolu, hedefDosya);
+
+  // Klasör dışına çıkmayı engelle
+  if (!tamYol.startsWith(klasorYolu)) {
+    res.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });
+    return res.end("Erişim engellendi.");
+  }
+
+  fs.readFile(tamYol, (err, icerik) => {
+    if (err) {
+      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+      return res.end("Dosya bulunamadı.");
+    }
+
+    const uzanti = path.extname(tamYol).toLowerCase();
+    const contentType = mimeTipleri[uzanti] || "application/octet-stream";
+    res.writeHead(200, { "Content-Type": contentType });
+    res.end(icerik);
+  });
+});
+
+server.listen(3000, "127.0.0.1", () => {
+  console.log("Sunucu çalışıyor: http://127.0.0.1:3000/sign_up.html");
+});
+
+
