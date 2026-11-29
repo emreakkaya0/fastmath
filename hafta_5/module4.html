@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title> Mantık Çözücü </title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+    <h1> Mantık Çözücü </h1> <br>
+
+    <table>
+        <tr>
+            <td class="yazilar"> Önermenizi girin:   </td>
+            <td> <input type="text" id="onerme_kutusu" class="not-allowed"> </td>
+            <td width="10"> </td>     
+            
+        </tr>
+    </table>
+
+    
+    
+
+    <table>
+        <tr>
+            <td> <button onclick="LogicSolver('onerme_kutusu')" class="hesap-makine-butonlari"> Hesapla </button> </td>
+            <td> <button onclick="Yazdir('∧','onerme_kutusu')" class="hesap-makine-butonlari">∧</button> </td>
+            <td> <button onclick="Yazdir('∨','onerme_kutusu')" class="hesap-makine-butonlari">∨</button> </td>
+        </tr>
+        <tr>
+            <td> <button onclick="Yazdir('→','onerme_kutusu')" class="hesap-makine-butonlari">→</button> </td>
+            <td> <button onclick="Yazdir('⊕','onerme_kutusu')" class="hesap-makine-butonlari">⊕</button> </td>
+            <td> <button onclick="Yazdir('⇔','onerme_kutusu')" class="hesap-makine-butonlari">⇔</button> </td>
+        </tr>
+        <tr>
+            <td> <button onclick="Yazdir('(','onerme_kutusu')" class="hesap-makine-butonlari">(</button> </td>
+            <td> <button onclick="Yazdir(')','onerme_kutusu')" class="hesap-makine-butonlari">)</button> </td>
+            <td> <button onclick="Yazdir('\'','onerme_kutusu')" class="hesap-makine-butonlari">'</button> </td>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title> Matris Hesaplayıcı</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+
+<body>
+    <h1> Matris Hesaplayıcı </h1><br>
+    
+    <table class="yazilar">
+        <tr>
+            <td> Satır sayısı: </td>
+            <td width="20"> </td>
+            <td>
+                <button id="increase_row" onclick="CreateMatrix('increase_row','row')"> + </button> 
+                <span id="row"> 1 </span> 
+                <button id="decrease_row" onclick="CreateMatrix('decrease_row','row')"> - </button> 
+            </td>
+        </tr>
+
+        <tr>
+            <td> Sütun sayısı:</td>
+            <td width="20"> </td>
+            <td> 
+                <button id="increase_column" onclick="CreateMatrix('increase_column','column')"> + </button> 
+                <span id="column"> 1 </span> 
+                <button id="decrease_column" onclick="CreateMatrix('decrease_column','column')"> - </button> 
+            </td>
+        </tr>
+    </table>
+
+    <br>
+    <button> Matirisi Oluştur </button>
+    <br><br>
+
+    <table class="yazilar">
+        <tr>
+            <td> <button> Özdeğer - Özvektör Hesapla</button></td>    
+            <td> <button>Tersini Al</button></td>         
+            <td> <button> Determinantını Hesapla</button> </td>
+            <td> <button>Transpozunu Al</button> </td>                
+        </tr>
+    </table>
+
+    <script src="script.js"> </script>
+
+</body>
+</html>

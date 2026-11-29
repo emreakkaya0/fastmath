@@ -1,0 +1,31 @@
+<!DOCTYPE html> 
+<html lang="tr">
+<head>
+    <title> Forum Sayfası </title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+
+<body>
+    <h1> Forum </h1>
+
+    <div class="saga-hizala">
+        <button onclick="Show('new_post')"> Gönderi Oluştur </button>
+        <a href="index.html"> <button> Çıkış Yap </button></a>
+    </div>
+    
+  
+    <hr>
+    <h3 class="yazilar"> Gönderiler: </h3>
+
+    <div id="new_post" class="sakla">
+        <table>
+            <tr> <td> <span class="yazilar"> Gönderi oluştur: </span> </td> </tr>
+            <tr> <td> <textarea class="forum-kutusu" id="create_post"> </textarea> </td> </tr>   
+            <tr> <td> <button onclick= "CreatePost('create_post')"> Gönder </button> </td> </tr>
+        </table> 
+    </div>
+     
+
+    <script src="script.js"></script>
+</body>
+</html>
