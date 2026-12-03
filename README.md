@@ -30,11 +30,9 @@ Bu proje matematiğe dayalı olup; dört işlem, basit cebir, trigonometri, matr
 
 Projenin düzgün çalışabilmesi için şu kurulumlar gerekebilir:
 
-\-GitHub'tan yerel ortamınıza yüklenecek dosyalar
-
-\-SQLite3
-
-\-Node.js
+-GitHub'tan yerel ortamınıza yüklenecek dosyalar
+-SQLite3
+-Node.js
 
 
 
