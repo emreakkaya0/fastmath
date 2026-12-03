@@ -1,6 +1,6 @@
 ## **FASTMATH**
 
----
+
 
 ##### 1\) PROJENİN AMACI
 
@@ -9,7 +9,7 @@
 Bu projenin temel amacı; günlük hayatta herhangi bir konuda basit-orta düzeyde hesaplama yapma ihtiyacı olan kişilerin ihtiyaçlarına cevap verebilecek ve kolayca erişilebilecek bir web sitesi oluşturulmasıdır.
 
 
-
+---
 
 
 ##### 2\) PROJE İÇERİĞİ
@@ -19,7 +19,7 @@ Bu projenin temel amacı; günlük hayatta herhangi bir konuda basit-orta düzey
 Bu proje matematiğe dayalı olup; dört işlem, basit cebir, trigonometri, matris işlemleri, birim dönüşümleri (hacim, sıcaklık vb.), sayı tabanı dönüşümleri gibi işlemleri yapmak amacıyla tasarlanacaktır. Aynı zamanda siteyi kullanan kullanıcıların şifre ve kullanıcı adı seçerek üye olabileceği ve birbirleri ile matematiksel konularda tartışabileceği bir topluluk (forum) bulunacaktır. HTML, CSS ve JavaScript başta olmak üzere başka yardımcı elemanlar ile tasarlanmış bir mimari üzerine kurulu olacaktır.
 
 
-
+---
 
 
 ##### 3\) SİSTEM KURULUMLARI
@@ -105,6 +105,8 @@ npm install
 Uygulamayı başlatın:
 
 npm start
+
+ÖNEMLİ: Komutları proje dosyalarının bulunuduğu klasörde çalıştırmaya dikkat edin.
 
 
 
