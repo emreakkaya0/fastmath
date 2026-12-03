@@ -1,12 +1,12 @@
 ## **FASTMATH**
 
-
+---
 
 ##### 1\) PROJENİN AMACI
 
 
 
-Bu projenin temel amacı; günlük hayatta herhangi bir konuda basit-orta düzeyde hesaplama yapma ihtiyacı olan kişilerin ihtiyaçlarına cevap verebilecek ve kolayca erişebilebilecek bir web sitesi oluşturulmasıdır.
+Bu projenin temel amacı; günlük hayatta herhangi bir konuda basit-orta düzeyde hesaplama yapma ihtiyacı olan kişilerin ihtiyaçlarına cevap verebilecek ve kolayca erişilebilecek bir web sitesi oluşturulmasıdır.
 
 
 
@@ -28,7 +28,7 @@ Bu proje matematiğe dayalı olup; dört işlem, basit cebir, trigonometri, matr
 
 
 
-Projenin düzgün çalışabilmesi şu kurulumlar gerekebilir:
+Projenin düzgün çalışabilmesi için şu kurulumlar gerekebilir:
 
 \-GitHub'tan yerel ortamınıza yüklenecek dosyalar
 
