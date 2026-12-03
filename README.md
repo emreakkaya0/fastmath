@@ -25,7 +25,9 @@ Bu proje matematik üzerine kurulu olup; dört işlem, basit cebir, trigonometri
 
 Projenin düzgün çalışabilmesi için şu kurulumlar gerekebilir:
 
-GitHub'tan yerel ortamınıza yüklenecek dosyalar, SQLite3, Node.js
+1. GitHub'tan yerel ortamınıza yüklenecek dosyalar <br>
+2. SQLite3 <br>
+3. Node.js
 
 
 
