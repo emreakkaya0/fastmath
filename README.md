@@ -83,7 +83,10 @@ npm install
 Uygulamayı başlatın: <br>
 npm start
 
-**ÖNEMLİ:** Komutları proje dosyalarının bulunuduğu klasörde çalıştırmaya dikkat edin.
+--- 
+
+#### ÖNEMLİ: <br>
+Komutları proje dosyalarının bulunuduğu klasörde çalıştırmaya dikkat edin.
 
 
 
