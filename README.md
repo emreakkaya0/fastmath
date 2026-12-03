@@ -33,11 +33,10 @@ GitHub'tan yerel ortamınıza yüklenecek dosyalar, SQLite3, Node.js
 
 Node.js kurulumu için https://nodejs.org adresinden LTS sürümünü indirip kurabilirsiniz. npm otomatik olarak yüklenir.
 
-PowerShell üzerinden kurmak için:
-
+PowerShell üzerinden kurmak için:  <br>
 winget install OpenJS.NodeJS.LTS
 
-SQLite3 (isteğe bağlı, veritabanını terminalden görüntülemek için):
+SQLite3 (isteğe bağlı, veritabanını terminalden görüntülemek için):  <br>
 winget install SQLite.SQLite
 
 
@@ -46,15 +45,14 @@ winget install SQLite.SQLite
 
 Terminali açın ve aşağıdaki komutları çalıştırın:
 
-sudo apt update
+sudo apt update  <br>
 sudo apt install nodejs npm sqlite3 -y
 
 
 
 **macOS**
 
-Homebrew yüklüyse terminalden şu komutla kurabilirsiniz:
-
+Homebrew yüklüyse terminalden şu komutla kurabilirsiniz:  <br>
 brew install node sqlite
 
 
@@ -63,8 +61,8 @@ brew install node sqlite
 
 Kurulumların başarılı olduğunu kontrol etmek için terminalde şu komutları çalıştırabilirsiniz:
 
-node -v
-npm -v
+node -v <br>
+npm -v <br>
 sqlite3 --version
 
 
@@ -74,15 +72,15 @@ sqlite3 --version
 
 Depoyu bilgisayarınıza klonlayın ve klasöre girin:
 
-git clone https://github.com/emreakkaya0/fastmath.git
+git clone https://github.com/emreakkaya0/fastmath.git <br>
 cd fastmath
 
 
-Proje bağımlılıklarını yükleyin:
+Proje bağımlılıklarını yükleyin: <br>
 npm install
 
 
-Uygulamayı başlatın:
+Uygulamayı başlatın: <br>
 npm start
 
 **ÖNEMLİ:** Komutları proje dosyalarının bulunuduğu klasörde çalıştırmaya dikkat edin.
