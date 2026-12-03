@@ -87,8 +87,9 @@ npm start
 
 --- 
 
-#### ÖNEMLİ: <br>
-Komutları proje dosyalarının bulunduğu klasörde çalıştırmaya dikkat edin.
+### NOTLAR: <br>
+- Komutları proje dosyalarının bulunduğu klasörde çalıştırmaya dikkat edin. <br>
+- Şu an proje geliştirme aşamasındadır. Bazı özellikler çalışmayabilir.
 
 
 
