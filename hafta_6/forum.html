@@ -1,0 +1,44 @@
+<!DOCTYPE html> 
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Forum Sayfası </title>
+    <link rel="stylesheet" href="style.css">
+    <style> body{background-image: url("images/background.jpg")}; </style>
+</head>
+
+<body>
+
+
+    <h1 class="ust-serit"> Forum </h1>
+
+    <table class="menu"> 
+        <tr>
+            
+            <td> <a href onclick="Refresh()"> <span> Yenile </span> </a> </td>  
+            <td width="20"></td>
+            <td> <a href onclick="Show('new_post'); return false;"> <span> Gönderi Oluştur </span> </a> </td>
+            <td width="20"></td>
+            <td> <a href="index.html"> <span> Çıkış Yap </span> </a> </td> 
+              
+        </tr>  
+    </table>
+    
+     
+    <h3> Gönderiler: </h3>
+    
+
+    <div id="new_post" class="sakla">
+        <table class="ortala">
+            <tr> <td> <span class="yazilar"> Gönderi oluştur: </span> </td> </tr>
+            <tr> <td> <textarea class="forum-kutusu" id="create_post"> </textarea> </td> </tr>   
+            <tr> <td> <button onclick= "CreatePost('create_post')"> Gönder </button> </td> </tr>
+        </table> 
+    </div>
+     
+
+    <script src="script.js"></script>
+</body>
+</html>

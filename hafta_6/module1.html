@@ -1,0 +1,57 @@
+<!DOCTYPE html> 
+<html lang="tr">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hesap Makinesi </title>
+    <link rel="stylesheet" href="style.css">
+    <style> body{background-image: url("images/background.jpg")}; </style>
+</head>
+
+<body>
+    <h1> Hesap Makinesi </h1> <br>
+     
+    <div class="ortala">
+    <input type="text" id="input_kutusu" class="metin-kutusu">
+    
+    
+    <table class="hesap-butonlari">
+        <tr><td height="15px"></td></tr>
+        <tr>
+            <td> <button onclick="Yazdir('1','input_kutusu')" > 1 </button> </td>
+            <td> <button onclick="Yazdir('2','input_kutusu')" > 2 </button> </td>
+            <td> <button onclick="Yazdir('3','input_kutusu')" > 3 </button> </td>
+            <td> <button onclick="Yazdir('+','input_kutusu')"  title="toplama"> + </button> </td> 
+        </tr>
+
+        <tr>
+            <td> <button onclick="Yazdir('4','input_kutusu')" > 4 </button> </td>
+            <td> <button onclick="Yazdir('5','input_kutusu')" > 5 </button> </td>
+            <td> <button onclick="Yazdir('6','input_kutusu')" > 6 </button> </td>
+            <td> <button onclick="Yazdir('-','input_kutusu')" title="çıkarma"> - </button> </td>
+        </tr>
+
+        <tr>
+            <td> <button onclick="Yazdir('7','input_kutusu')" > 7 </button> </td>
+            <td> <button onclick="Yazdir('8','input_kutusu')" > 8 </button> </td>
+            <td> <button onclick="Yazdir('9','input_kutusu')" > 9 </button> </td>
+            <td> <button onclick="Yazdir('x','input_kutusu')"  title="çarpma"> x </button> </td>
+
+        </tr>
+
+        <tr>
+            <td> <button onclick="Temizle('input_kutusu')" > sil </button> </td>
+            <td> <button onclick="Yazdir('0','input_kutusu')" > 0 </button> </td>
+            <td> <button onclick="Yazdir('=','input_kutusu')" title="eşittir"> = </button> </td>
+            <td> <button onclick="Yazdir('÷','input_kutusu')" title="bölme"> ÷ </button> </td>
+        </tr>  
+    </table>
+    
+    <br> <a href="index.html" target="_self"> <button> Geri Dön </button> </a> 
+    </div>
+   
+    <script src="script.js"></script>
+    
+</body>
+</html>

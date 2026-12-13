@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Matris Hesaplayıcı</title>
+    <link rel="stylesheet" href="style.css">
+    <style> body{background-image: url("images/background.jpg")}; </style>
+</head>
+
+<body>
+    <h1> Matris Hesaplayıcı </h1><br>
+    
+    <div class="ortala">
+
+    <table class="yazilar">
+        <tr>
+            <td> Satır sayısı: </td>
+            <td width="20"> </td>
+            <td>
+                <button id="decrease_row" onclick="CreateMatrix('decrease_row','row')"> - </button> 
+                <span id="row"> 1 </span> 
+                <button id="increase_row" onclick="CreateMatrix('increase_row','row')"> + </button> 
+                
+            </td>
+        </tr>
+
+        <tr>
+            <td> Sütun sayısı:</td>
+            <td width="20"> </td>
+            <td> 
+                <button id="decrease_column" onclick="CreateMatrix('decrease_column','column')"> - </button> 
+                <span id="column"> 1 </span> 
+                <button id="increase_column" onclick="CreateMatrix('increase_column','column')"> + </button>          
+            </td>
+        </tr>
+    </table>
+
+    <br><hr><br>  
+    
+    <div id="matrix" class="matris-duzeni"></div>
+
+
+    <table class="yazilar">
+        <tr>
+            <td> <button> Özdeğer - Özvektör Hesapla</button></td>    
+            <td> <button>Tersini Al</button></td>         
+            <td> <button> Determinantını Hesapla</button> </td>
+            <td> <button>Transpozunu Al</button> </td>                
+        </tr>     
+    </table>
+
+    <button onclick="PrintMatrix('row','column','matrix')"> Matirisi Oluştur </button>
+    <a href="index.html" target="_self"> <button> Geri Dön </button> </a> 
+    </div>
+
+    
+    <script src="script.js"> </script>
+
+</body>
+</html>
