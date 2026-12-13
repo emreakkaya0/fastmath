@@ -1,0 +1,167 @@
+h1,h2{
+    font-family: 'Segoe UI';         
+    font-weight: 600;
+    color: white;
+}
+
+h3{
+    font-family: 'Segoe UI';
+    color: white;;
+}
+
+hr{
+    color: aqua;
+}
+
+
+button {
+    font-family: 'Segoe UI';
+    font-size: large; 
+    background-color: #034f6f; 
+    border: none;
+    color: white;
+    min-width: 150px;
+    min-height: 40px;
+    padding: 8px 16px;
+    border-radius:10px; 
+}
+
+img{
+    border-radius: 25px;
+    object-fit: cover;
+    
+    
+
+}
+
+a img {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+  z-index: 1;
+}
+
+a:hover img {
+  transform: scale(1.02);
+  z-index: 10;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+
+textarea{
+    color: white;
+    border: 0.5px solid #777777;
+    border-radius: 5px;
+    background-color: #3f3f3f;
+
+    
+}
+
+span, .yazilar, p{
+    font-family: 'Verdana';  
+    color: white;
+}
+
+
+input, select, .metin-kutusu{
+    font-family: Verdana;
+    width: 200px;
+    height: 30px;
+    vertical-align: middle;
+    box-sizing: border-box;
+    display: inline-block;
+
+    color: white;
+    border: 0.5px solid #777777;
+    border-radius: 5px;
+    background-color: #3f3f3f;
+
+}
+
+
+.forum-kutusu{
+    width: 500px;
+    height: 200px;
+    resize: none;
+}
+
+.metin-kutusu{
+    display: inline-block;
+    
+}
+
+.hesap-butonlari button{
+    font-family:'Segoe UI';
+    font-size: large;
+    border:0px;
+    width: 140px;
+    height: 40px;   
+    border-radius: 10px;
+    background-color:#034f6f;
+    color: white;
+
+}
+
+
+.sakla{
+    display: none;
+}
+
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.ust-serit{
+    width:100%;
+    background-color: #1d183b;
+    color:white;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 20px 20px;
+
+    
+    table{
+    position: fixed; 
+    top: 50px;       
+    right: 20px;      
+    display: flex;
+    align-items: right;
+    gap: 30px;
+    }
+  
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    
+}
+
+
+.ortala {
+    width: fit-content;
+    margin: 200px auto 0 auto;
+}
+
+
+
+.matris-duzeni{  
+    input{      
+        border-radius: 10px;
+        width: 25px;
+        box-sizing: border-box;           
+    }
+}
+
+.trigonometrik-tablo{
+
+    border-collapse: collapse; 
+    background: transparent;
+
+    tr,td{
+    border: 1px solid #ffffff;
+    padding: 8px 12px;
+    background: transparent;
+    }
+}
+  

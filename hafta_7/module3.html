@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sayı Tabanı Dönüştürücü </title>
+    <link rel="stylesheet" href="style.css">
+    <style> body{background-image: url("images/background.jpg")}; </style>
+</head>
+
+<body>
+
+    <div class="ust-serit">
+    <h1> Sayı Tabanı Dönüştürücü </h1> 
+
+    <table>
+        <tr>
+            <td> <a href="index.html"> <span> Geri Dön </span> </a> </td>
+        </tr>
+    </table>
+    </div>
+
+
+    <table class="ortala"> 
+        <tr>
+            <td colspan="3" class="yazilar"> Dönüştürülen sayı tabanı: </td>
+            <td colspan="3" class="yazilar"> Dönüştürüleceği sayı tabanı: </td>
+        </tr>
+        <tr>
+            <td> <input type="text" id="sayi"> </td>
+
+            <td> 
+            <select id="sayi_input">
+                <option>SEÇİM YAPINIZ</option>
+                <option>Decimal</option>
+                <option>Binary</option>
+                <option>Hexadecimal</option>
+                <option>Octal</option>
+            </select>
+            </td>
+
+            <td width="300"></td>
+            
+      
+            <td> 
+            <select id="sayi_output">
+                <option>SEÇİM YAPINIZ</option>
+                <option>Decimal</option>
+                <option>Binary</option>
+                <option>Hexadecimal</option>
+                <option>Octal</option>
+            </select>
+            </td>
+
+            <td> <span id="sayi_result" class="metin-kutusu"> </span> </td>
+        </tr>
+        <tr>
+            <td> <button onclick="NumberConvert('sayi','sayi_input','sayi_output','sayi_result')" class="yazilar"> Dönüştür </button> </td>
+        </tr>  
+       
+    </table>
+   
+
+    <script src="script.js"> </script>
+
+</body>
+</html>
