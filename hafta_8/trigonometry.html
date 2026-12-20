@@ -1,0 +1,111 @@
+<!DOCTYPE html> 
+<html lang="tr">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Trigonometri </title>
+    <link rel="stylesheet" href="style.css">
+    <style> body{background-image: url("images/background.jpg")}; </style>
+</head>
+
+<body>  
+
+    <div class="ust-serit">
+        <h1> Trigonometri</h1>
+
+        <table>
+            <tr>
+                <td> <a href="index.html" target="_self"> <span> Geri Dön</span> </a> </td>
+            </tr>
+        </table>
+    </div>
+
+
+    <div class="ortala">
+
+    <table class="yazilar">
+
+        <tr>
+            <td> 
+            <select id="choice"> 
+                <option> SEÇİM YAPINIZ </option>
+                <option id="sin">sin</option>
+                <option id="cos">cos</option>
+                <option id="tan">tan</option>
+                <option id="cot">cot</option>
+                <option id="sec">sec</option>
+                <option id="cosec">cosec</option>              
+            </select> 
+            </td>
+
+            <td> <input type="text" id="angle"> </input> </td>
+
+            <td> <span>  =  </span> </td>
+
+            <td> <span id="result_box" class="metin-kutusu"> </span> </td>
+        </tr>
+
+        <tr>
+            <td> <button onclick="Trigonometry(document.getElementById('choice').selectedOptions[0].id ,'angle', 'result_box')"> Hesapla </button></td>
+        </tr>
+    </table>
+
+    <h3> Sık karşılaşılan ölçüler için pratik tablo: </h3>
+     
+    <table class="trigonometrik-tablo yazilar">
+        <tr>
+            <td>  </td>
+            <td title="Üçgende sinüs: Karşı/Hipotenüs anlamına gelir."> sinx </td>
+            <td title="Üçgende kosinüs: Komşu/Hipotenüs anlamına gelir."> cosx </td>
+            <td title="Üçgende tanjant: Karşı/Komşu anlamına gelir."> tanx </td>
+            <td title="Üçgende kotanjant: Komşu/Karşı anlamına gelir."> cotx </td>
+        </tr>
+
+        <tr>
+            <td> 0° </td>
+            <td> 0 </td>
+            <td> 1 </td>
+            <td> 0 </td>
+            <td> Tanımsız </td>
+        </tr>
+
+        <tr> 
+            <td> 30° </td>
+            <td> 1/2 </td>
+            <td> √3/2 </td>
+            <td> 1/√3 </td>
+            <td> √3 </td>
+        </tr>
+
+        <tr>
+            <td> 45° </td>
+            <td> √2/2 </td>
+            <td> √2/2 </td>
+            <td> 1 </td>
+            <td> 1 </td>
+        </tr>
+
+        <tr> 
+            <td> 60° </td>
+            <td> √3/2 </td>
+            <td> 1/2 </td>
+            <td> √3 </td>
+            <td> 1/√3 </td>
+        </tr>
+
+        <tr>
+            <td> 90° </td>
+            <td> 1 </td>
+            <td> 0 </td>
+            <td> Tanımsız </td>
+            <td> 0</td>
+        </tr>
+    </table>
+   
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
