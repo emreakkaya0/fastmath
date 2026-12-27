@@ -1,0 +1,78 @@
+<!DOCTYPE html> 
+<html lang="tr">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kalkülüs </title>
+    <link rel="stylesheet" href="style.css">
+    <style> body{background-image: url("images/background.jpg")}; </style>
+</head>
+
+<body>  
+ 
+    <div class="ust-serit">
+    <h1> Kalkülüs </h1>
+
+    <table>
+        <tr> <td> <a href="index.html" target="_self" > <span> Geri Dön </span> </a> </td> </tr>  
+    </table>
+    </div>
+
+    <div class="ortala cebir-kutulari">
+        <p><i> NOT: Bu modül birinci dereceden denklemler (ax+b) için tasarlanmıştır </i></p>
+        <p> x<sub>a</sub> noktasında limit: </p>
+    <table>
+        <tr> 
+            <td> <span> lim </span> </td>
+            <td> <input type="text" id="a_lim"> </td>
+            <td> <span> x + </span> </td>
+            <td> <input type="text" id="b_lim"> </td>
+            <td> <span> = <span> <span id="result_lim" class="metin-kutusu"></span></td>
+        </tr>
+        <tr>
+            <td> <span> x → </span>  </td>
+            <td> <input type="text" id="x_lim"> </td>
+        </tr>
+    </table>
+
+    <button onclick="Limit('a_lim','b_lim','x_lim','result_lim')"> Hesapla </button> 
+      
+
+    <p> f(x)'in türevi: </p>
+    <table>
+        <tr> 
+            <td> <span> f(x) =</span> </td>
+            <td> <input type="text" id="a_dev"> <span> x+ </span> <input type="text" id="b_dev"> </td>        
+        </tr>
+        <tr>
+            <td> <span> f'(x) = </span>  </td>
+            <td> <span id="result_dev" class="metin-kutusu"> </span> </td>
+        </tr>
+    </table>
+
+    <td> <button onclick="Derivative('a_dev','b_dev','result_dev')"> Hesapla </button> </td>
+      
+
+    <p> f(x)'in integrali: </p>
+    <table>
+        <tr>
+            <td> <span> f(x) =</span> </td>
+            <td> <input type="text" id="a_int"> <span> x+ </span> <input type="text" id="b_int"> </td>        
+        </tr>
+        <tr>
+            <td> <span> ∫ f(x) dx = </span>  </td>
+            <td> <span id="result_int" class="metin-kutusu"> </span> </td>
+           
+        </tr>
+    </table>
+
+    <td> <button onclick="Integral('a_int','b_int','result_int')"> Hesapla </button> </td>
+
+    </div> 
+
+
+    <script src="script.js"></script>
+         
+</body>
+</html>
